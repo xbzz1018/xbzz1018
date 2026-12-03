@@ -15,7 +15,7 @@ public_repositories = set(json.loads(
 for path in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md")]:
     body = path.read_text(encoding="utf-8")
     links = re.findall(r"!?\[[^\]\n]*\]\(\s*([^\s)]+)", body)
-    links += re.findall(r"\b(?:src|srcset)=[\"']([^\"']+)[\"']", body)
+    links += re.findall(r"\b(?:href|src|srcset)=[\"']([^\"']+)[\"']", body)
     for link in links:
         target = urlsplit(link)
         if not target.scheme and not target.netloc and target.path:

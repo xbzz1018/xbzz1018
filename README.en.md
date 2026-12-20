@@ -6,7 +6,7 @@
   <img src="assets/banner.svg" alt="kukuP / xbzz1018 · LLM Applications &amp; Backend Development" width="100%">
 </picture>
 
-I build Agent applications and backend services, with a focus on tool calling, retrieval, and task orchestration.
+I build LLM applications and backend services. I’m currently customizing RAGFlow and working on knowledge retrieval and agent evaluation.
 
 **[Personal portfolio ↗](https://kukup.xbzz.cloud/)** · [Open-source contributions](#open-source-contributions) · [中文](README.md)
 
@@ -35,7 +35,7 @@ I build Agent applications and backend services, with a focus on tool calling, r
   </tr>
 </table>
 
-More projects · [Agent Quality Harness](https://github.com/xbzz1018/agent-quality-gate) · [SignalForge Java](https://github.com/xbzz1018/SignalForge-Java) · [WorkPilot](https://github.com/xbzz1018/workpilot) · [LearningLoop](https://github.com/xbzz1018/learningloop) · [All public repositories](https://github.com/xbzz1018?tab=repositories&type=source)
+More projects · [Agent Quality Harness](https://github.com/xbzz1018/agent-quality-gate) · [SignalForge Java](https://github.com/xbzz1018/SignalForge-Java) · [WorkPilot](https://github.com/xbzz1018/workpilot) · [PRHarbor](https://github.com/xbzz1018/PRHarbor) · [LearningLoop](https://github.com/xbzz1018/learningloop) · [All public repositories](https://github.com/xbzz1018?tab=repositories&type=source)
 
 ## Open-source contributions
 

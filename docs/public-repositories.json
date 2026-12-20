@@ -1,8 +1,9 @@
 {
   "verified_at": "2026-11-16",
-  "note": "Public repositories verified through the GitHub API; offline validation uses this list. SignalForge-Python and SignalForge-Java rechecked on 2026-11-20.",
+  "note": "Public repositories verified through the GitHub API; offline validation uses this list. SignalForge-Python and SignalForge-Java rechecked on 2026-11-20. PRHarbor verified on 2026-12-20.",
   "repositories": [
     "ModelPort",
+    "PRHarbor",
     "SignalForge",
     "SignalForge-Java",
     "SignalForge-Python",

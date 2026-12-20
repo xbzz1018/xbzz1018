@@ -6,7 +6,7 @@
   <img src="assets/banner.svg" alt="kukuP / xbzz1018 · 大模型应用与后端开发" width="100%">
 </picture>
 
-我做 Agent 应用和后端服务，关注工具调用、检索和任务编排。
+我做大模型应用和后端服务，最近在做 RAGFlow 二次开发，关注知识库检索和 Agent 评测。
 
 **[个人作品集 ↗](https://kukup.xbzz.cloud/)** · [开源贡献](#开源贡献) · [English](README.en.md)
 
@@ -35,7 +35,7 @@
   </tr>
 </table>
 
-更多项目 · [Agent Quality Harness](https://github.com/xbzz1018/agent-quality-gate) · [SignalForge Java](https://github.com/xbzz1018/SignalForge-Java) · [WorkPilot](https://github.com/xbzz1018/workpilot) · [LearningLoop](https://github.com/xbzz1018/learningloop) · [全部公开仓库](https://github.com/xbzz1018?tab=repositories&type=source)
+更多项目 · [Agent Quality Harness](https://github.com/xbzz1018/agent-quality-gate) · [SignalForge Java](https://github.com/xbzz1018/SignalForge-Java) · [WorkPilot](https://github.com/xbzz1018/workpilot) · [PRHarbor](https://github.com/xbzz1018/PRHarbor) · [LearningLoop](https://github.com/xbzz1018/learningloop) · [全部公开仓库](https://github.com/xbzz1018?tab=repositories&type=source)
 
 ## 开源贡献
 
